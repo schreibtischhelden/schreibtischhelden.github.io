@@ -1,0 +1,6 @@
+# RFC 9116. Renew Expires at least yearly.
+Contact: https://github.com/schreibtischhelden/schreibtischhelden.github.io/security/advisories/new
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, de
+Canonical: https://schreibtischhelden.github.io/.well-known/security.txt
+Policy: https://github.com/schreibtischhelden/.github/blob/main/SECURITY.md
